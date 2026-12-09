@@ -38,7 +38,7 @@ incidents/<日期>-<厂商>-<标题>/
 
 | 日期 | 分级 | 厂商 | 事故 | 时长 | 报告类型 |
 |---|---|---|---|---|---|
-| 2026-12-09 | C | Apple | [Apple 多服务故障（Outage）：App Store、Apple Music、Apple TV、Podcasts、iTunes Sto](incidents/2026-12-09-apple-outage-app-store-apple-music-apple-tv/) | 230 min | Apple 系统状态页（仅状态记录，无技术说明） |
+| 2026-12-09 | C | Apple | [Apple 多服务故障（Outage）：App Store、Apple Music、Apple TV、Podcasts、iTunes Sto](incidents/2026-12-09-apple-outage-app-store-apple-music-apple-tv/) | 318 min | Apple 系统状态页（仅状态记录，无技术说明） |
 | 2026-11-17 | C | NSA | [NSANet 机密内网临时降级（例行维护期间）](incidents/2026-11-17-nsa-nsanet-classified-network-temporary-degradation/) | — | NSA 官方新闻稿声明（短声明，无技术报告） |
 | 2026-11-17 | C | Apple | [iCloud 登录与 App Store 故障：仅一句「内部更新」](incidents/2026-11-17-apple-icloud-sign-in-and-app-store-internal-update/) | 270 min | Apple 系统状态页（仅状态记录，无任何说明） |
 | 2026-11-16 | C | United Airlines | [配重平衡系统故障导致航班延误](incidents/2026-11-16-united-airlines-weight-and-balance-system-outage/) | 90 min | 工会与公司发言人表述（无书面报告） |
@@ -52,4 +52,4 @@ incidents/<日期>-<厂商>-<标题>/
 | 2026-10-20 | A | Google Cloud | [Multiple services were experiencing issues in the europe-west2 region.](incidents/2026-10-20-google-cloud-multiple-services-were-experiencing-issues-in/) | 368 min | Google Cloud Incident Report (厂商官方) |
 | 2026-10-07 | B | Anthropic (Claude) | [Elevated errors on platform.claude.com](incidents/2026-10-07-anthropic-claude-elevated-errors-on-platform-claude-com/) | 8915 min | Anthropic (Claude) 状态页事故记录 |
 
-_最后更新：2026-12-09 04:28 UTC_
+_最后更新：2026-12-09 11:41 UTC_

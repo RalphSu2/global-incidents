@@ -8,8 +8,8 @@
   "incident_ids": [],
   "severity_ours": "major",
   "start_utc": "2026-12-09T00:37:00+00:00",
-  "end_utc": null,
-  "duration_minutes": 230,
+  "end_utc": "2026-12-09T05:55:00+00:00",
+  "duration_minutes": 318,
   "affected_products": [
     "App Store",
     "Apple Music",
@@ -20,7 +20,7 @@
   "official_report_url": "https://www.apple.com/support/systemstatus/",
   "official_report_kind": "Apple 系统状态页（仅状态记录，无技术说明）",
   "recheck": false,
-  "text_sha256": "01d24511f3bb5075c78f3278c39885596ab85f05048f3e35b89a059c3757b6f5",
+  "text_sha256": "932e55831c2a265625e73971ae8ffd51ea25918c61434ba8d8034e69b8f6f9fc",
   "raw_files": [
     {
       "file": "raw/official-report.json",
@@ -33,12 +33,21 @@
       "bytes": 2881,
       "sha256": "decfd9b25a7e1ddf5742526524c8889dd2afcd9ce36d7d9d6718e081c6e4cfcf",
       "source_url": "https://developer.apple.com/system-status/"
+    },
+    {
+      "file": "raw/official-report-r2.json",
+      "bytes": 8376,
+      "sha256": "932e55831c2a265625e73971ae8ffd51ea25918c61434ba8d8034e69b8f6f9fc",
+      "source_url": "https://www.apple.com/support/systemstatus/data/system_status_en_US.js",
+      "captured_at": "2026-12-09T11:41:59.026683+00:00"
     }
   ],
   "captured_at": "2026-12-09T04:27:08.008883+00:00",
   "detected_by": "apple_status",
   "dedupe_key": "apple:2000005842:20261209T0037",
-  "revision": 1,
+  "revision": 2,
   "notes": "Apple 从不发布 PIR/PES/Post-Mortem 等技术报告，本条为 C 级：仅官方状态页记录 + 开发者侧渲染快照，无任何根因说明。",
-  "significance": 9.0
+  "significance": 9.0,
+  "apple_fingerprint": "f004326a1dc6998175a81a41a890c1608a839f1b48451acdb50a1f8d6e870579",
+  "last_changed_at": "2026-12-09T11:41:59.026683+00:00"
 }
