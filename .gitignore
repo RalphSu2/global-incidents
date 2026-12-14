@@ -1,0 +1,24 @@
+# 运行痕迹与凭据 —— 绝不提交
+.env
+*.env
+.env.*
+
+# 管道运行时状态（含已见 key / 复查指纹）
+state.json
+recheck_state.json
+last_discover.json
+
+# 待发布条目与仓库克隆（只在工作区存在；若在仓库内运行则跳过）
+staging/
+workspace/
+repo/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
