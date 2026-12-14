@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-13-microsoft-azure-storage-multi-region-failure",
+  "vendor": "Microsoft Azure",
+  "title": "Azure Storage experiencing issues across multiple regions",
+  "tier": "C",
+  "tier_meaning": "C = 厂商未发布技术报告，仅有官方声明 / 状态页 / 通报",
+  "vendor_report_available": false,
+  "incident_ids": [
+    "YG6T-SK8"
+  ],
+  "severity_ours": "major",
+  "start_utc": "2026-12-13T17:30:00+00:00",
+  "end_utc": "2026-12-14T04:30:00+00:00",
+  "duration_minutes": 660,
+  "affected_products": [],
+  "official_report_url": "https://azure.status.microsoft/en-us/status/history/",
+  "official_report_kind": "Azure 状态历史页事故记录（未发布 PIR） · YG6T-SK8",
+  "recheck": false,
+  "text_sha256": "4965a659243c9cb4c641cc383b752826b220681899c1658c1c7c53db688acdc2",
+  "raw_files": [
+    {
+      "file": "raw/official-report.html",
+      "bytes": 105610,
+      "sha256": "47636467fec986f029a3b753a2bd1e2d5d3fefb412fcc2b1040205f6a4d08dcb",
+      "source_url": "https://azure.status.microsoft/en-us/status/history/"
+    },
+    {
+      "file": "raw/azure-official-updates-archive.md",
+      "bytes": 5156,
+      "sha256": "c64fe86b09980bf3d2982624e51b9eec02c01549a6469e6c2acd60bea0ef7275",
+      "source_url": "https://azure.status.microsoft/en-us/status/"
+    }
+  ],
+  "captured_at": "2026-12-14T04:52:16.107940+00:00",
+  "detected_by": "azure_status",
+  "dedupe_key": "azure-hist:YG6T-SK8",
+  "revision": 1,
+  "notes": "Azure 对多区域/多服务事件（Scenario 1）按政策应发布 PIR，本次未发布；官方历史页只有 What happened / Current Status 两段，事故期间的逐条更新（含根因表述）已在事故结束后从线上撤下，引文见 raw/azure-official-updates-archive.md。",
+  "significance": 4.0
+}
