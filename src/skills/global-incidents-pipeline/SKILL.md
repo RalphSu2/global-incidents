@@ -90,7 +90,8 @@ python3 pipeline.py recheck --dry
 
 ## 敏感信息
 
-- pipeline 从 `GITHUB_TOKEN`/`GH_TOKEN` 环境变量或 `/root/.hermes/.env` 读 token，**文件里没有任何密钥**；日志经 `_mask()` 脱敏
+- **仓库里的 `src/pipeline.py` 是快照，不是符号链接**：以 `/root/global_incidents/pipeline.py` 为准，改完必须 `cp` 到 `repo/src/pipeline.py` 并提交，否则公开副本会默默过期。库里不能放 symlink——`git checkout -B main origin/main` 会把它覆盖掉
+- pipeline 从 `GITHUB_TOKEN`/`GH_TOKEN` 环境变量或 `GI_TOKEN_FILE` 指定的文件（默认 `/root/.hermes/.env`）读 token，**文件里没有任何密钥**；日志经 `_mask()` 脱敏
 - 提交代码到 `src/` 前跑一遍扫描：`github_pat_` / `ghp_` / `x-access-token:<值>@` / `sk-` / 长 base64
 - 绝不把 `.env`、`state.json`（含运行痕迹）、`staging/`、`repo/.git` 提交进 `src/`
 - PR body、汇报、代码注释里都不出现 token；URL 用 `https://x-access-token:{token}@...` 占位形式

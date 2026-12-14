@@ -35,6 +35,8 @@ src/
 
 ## 二、想自己跑
 
+> **注意：`src/pipeline.py` 是一份快照，不是符号链接。** 日常开发以工作区的 `/root/global_incidents/pipeline.py` 为准，改完需要 `cp /root/global_incidents/pipeline.py src/pipeline.py` 再提交，否则这里的副本会过期。（不放 symlink 是因为发布流程会把工作区仓库 checkout 到其他分支，symlink 目标会被覆盖。）
+
 ```bash
 git clone <this-repo> gi && cd gi
 export GITHUB_TOKEN=<你的 token>        # 需要目标仓库的写权限 + PR 权限
