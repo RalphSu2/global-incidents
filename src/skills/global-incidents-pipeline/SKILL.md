@@ -104,3 +104,4 @@ python3 pipeline.py recheck --dry
 4. **同一事故挂多条 event**：Apple 用 `messageId`、Azure 用 tracking ID 归并，否则一起事故记成 N 条
 5. **`epochEndDate` 可能是历史残留**（早于 startDate），不能直接算时长
 6. **Apple 只保留当天事件**：跨日未恢复的条目第二天复查会「已不在端点中」，属正常跳过，不是错误
+7. **清理已合并分支不能用 sha 祖先关系判断**：本仓库一律 squash 合并，分支提交不会出现在 main 的祖先链上（`merge-base --is-ancestor` 会误判为「未合并」）。正确做法：`GET /pulls?state=all&head=<owner>:<branch>` 看关联 PR 的 `merged_at` 非空，再 `DELETE /git/refs/heads/<branch>`。分支删除后本地 `git remote prune origin` 清掉残留的 remote-tracking ref
