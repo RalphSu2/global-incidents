@@ -25,7 +25,7 @@ metadata:
 |---|---|
 | `/root/global_incidents/pipeline.py` | 采集管道（仅标准库，无三方依赖） |
 | `/root/global_incidents/staging/<slug>/` | 待发布条目 |
-| `/root/global_incidents/repo/` | GitHub 仓库克隆（`ralphsu2/global-incidents`），**只放 incidents + INDEX** |
+| `/root/global_incidents/repo/` | GitHub 仓库克隆（`ralphsu2/global-incidents`）：`incidents/` + `INDEX.md` + `src/`（管道与手册的公开副本） |
 | `/root/global_incidents/state.json` | 已见 key，幂等靠它 |
 | `/root/global_incidents/recheck_state.json` | 复查指纹 |
 | `/root/global_incidents/README.md` | 管道文档，**改源必同步改它** |
