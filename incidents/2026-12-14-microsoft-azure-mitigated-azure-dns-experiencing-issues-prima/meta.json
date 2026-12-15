@@ -1,0 +1,31 @@
+{
+  "slug": "2026-12-14-microsoft-azure-mitigated-azure-dns-experiencing-issues-prima",
+  "vendor": "Microsoft Azure",
+  "title": "Mitigated - Azure DNS experiencing issues primarily in West Europe",
+  "tier": "C",
+  "tier_meaning": "C = 厂商未发布技术报告，仅有官方声明 / 状态页 / 通报",
+  "vendor_report_available": false,
+  "incident_ids": [
+    "JR7S-M18"
+  ],
+  "severity_ours": "major",
+  "start_utc": "2026-12-14T10:55:00+00:00",
+  "end_utc": "2026-12-14T16:00:00+00:00",
+  "duration_minutes": 305,
+  "affected_products": [],
+  "official_report_url": "https://azure.status.microsoft/en-us/status/history/",
+  "official_report_kind": "Azure 状态历史页事故记录（未发布 PIR） · JR7S-M18",
+  "recheck": false,
+  "text_sha256": "4766dcd051dfba9c46bed8ab0ad7bde89aa9b65ccea32c0a56a1733aedb55007",
+  "raw_files": [
+    {
+      "file": "raw/official-report.html",
+      "bytes": 115827,
+      "sha256": "08c8564a290fae69bf6063dab04f2f974b3e36e4b27852c462cda1805218719c",
+      "source_url": "https://azure.status.microsoft/en-us/status/history/"
+    }
+  ],
+  "captured_at": "2026-12-15T02:00:28.713823+00:00",
+  "detected_by": "azure_status",
+  "dedupe_key": "azure-hist:JR7S-M18"
+}
