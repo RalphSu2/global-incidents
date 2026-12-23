@@ -1,6 +1,8 @@
 # Microsoft Azure — Post Incident Review (PIR) – Azure DNS：西欧多服务解析失败与超时（Tracking ID JR7S-M18）
 
-> **分级：A 级** · **厂商已发布正式 Post Incident Review**。本 PIR 与 2026-12-15 存档的 C 级状态页条目（`2026-12-14-microsoft-azure-mitigated-azure-dns-experiencing-issues-prima`）为**同一起事故、同一 Tracking ID（JR7S-M18）**，此处为厂商事后补发的 PIR 内容。
+> **分级：A 级** · **厂商已发布正式 Post Incident Review**。
+>
+> **归档合并说明**：同一起事故（Tracking ID **JR7S-M18**）在 2026-12-15 曾以 C 级状态页记录形式暂存（`azure-hist:JR7S-M18`，**未合并入 main**）。2026-12-23 厂商补发 PIR 后，两条统一并入本条 A 级记录；C 级暂存条目已作废，索引中同一事故只保留这一条。
 
 ## 一句话结论
 
@@ -85,7 +87,7 @@ Azure App Service、Azure Active Directory B2C、Azure Backup、Azure Container 
 
 **④ 身份面与入口面同时受损** —— 受影响清单里 Entra ID、Managed identities、Front Door、AKS、Storage、Resource Manager 同列。这类「共用底座」的连锁名单说明：控制面组件（DNS、身份）一旦降级，业务侧看到的是多个不相关依赖同时报警，排障时应优先怀疑公共底座而非逐个排查下游。
 
-**⑤ 存量条目需合并** —— 2026-12-15 已存档的 C 级条目（同 JR7S-M18）中「厂商未披露根因」「承诺约 14 天内发布 PIR」的表述，已由本 PIR 兑现。建议人工合并为一条 A 级记录，避免同一事故在索引中出现两次。
+**⑤ 存量条目已合并** —— 2026-12-15 曾以 C 级状态页记录暂存（同 JR7S-M18）的「厂商未披露根因」「承诺约 14 天内发布 PIR」表述，已由本 PIR 兑现；该 C 级暂存条目已作废，本条目为该事故的**唯一**记录，索引中不再出现第二条。
 
 **⑥ 整改进度可复查** —— 4 项整改中 1 项已完成、3 项跨 2026-12 至 2027-04。后续复查 PIR 页面时应核对这几项状态是否有更新。
 
@@ -95,4 +97,4 @@ Azure App Service、Azure Active Directory B2C、Azure Backup、Azure Container 
 - **报告类型**：Azure Post Incident Review (PIR)（含 What happened / What went wrong and why / How did we respond / 整改项）
 - **本地归档**：`raw/official-report.html`（采集时点 2026-12-23T02:00:19Z 的页面快照，SHA256 `db9c526488aa2144…`，完整值见 `sources.md`）
 - **一手性**：本文件所引官方文本均取自上述已归档的一手抓取快照，非第三方转引
-- **结论**：✅ 厂商已发布正式技术报告（A 级）；同事故的 C 级条目见 `2026-12-14-microsoft-azure-mitigated-azure-dns-experiencing-issues-prima`
+- **结论**：✅ 厂商已发布正式技术报告（A 级）；同事故的 C 级状态页记录已于 2026-12-23 并入本条（不再单独成条）
