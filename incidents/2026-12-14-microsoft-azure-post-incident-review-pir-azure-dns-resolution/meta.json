@@ -1,0 +1,33 @@
+{
+ "slug": "2026-12-14-microsoft-azure-post-incident-review-pir-azure-dns-resolution",
+ "vendor": "Microsoft Azure",
+ "title": "Post Incident Review (PIR) – Azure DNS – Resolution failures and timeouts for multiple services in West Europe",
+ "tier": "A",
+ "tier_meaning": "A = 厂商发布了正式技术报告",
+ "vendor_report_available": true,
+ "incident_ids": [
+  "JR7S-M18"
+ ],
+ "severity_ours": "major",
+ "start_utc": "2026-12-14T10:55:00+00:00",
+ "end_utc": "2026-12-14T16:00:00+00:00",
+ "duration_minutes": 305,
+ "affected_products": [],
+ "official_report_url": "https://azure.status.microsoft/en-us/status/history/",
+ "official_report_kind": "Azure Post Incident Review (PIR) · JR7S-M18",
+ "recheck": false,
+ "text_sha256": "6eec90f523ab23f85b9b991e61b91c153941c69b8570c6ad6e1b0466c5d4fafa",
+ "raw_files": [
+  {
+   "file": "raw/official-report.html",
+   "bytes": 122621,
+   "sha256": "db9c526488aa21445de9f9a2a17d5206e96008d99b963253445a2c19a84b837a",
+   "source_url": "https://azure.status.microsoft/en-us/status/history/"
+  }
+ ],
+ "captured_at": "2026-12-23T02:00:19.505948+00:00",
+ "detected_by": "azure_pir",
+ "dedupe_key": "azure-pir:56c0d5266b453ab3",
+ "revision": 1,
+ "notes": "合并记录：同一起事故（Tracking ID JR7S-M18）2026-12-15 曾以 C 级条目暂存于 PR #12（azure-hist:JR7S-M18，未合并入 main）；2026-12-23 PIR 发布后并入本条 A 级记录，PR #12 已关闭作废。索引中同一事故只保留本条。"
+}
