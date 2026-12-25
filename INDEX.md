@@ -34,12 +34,13 @@ incidents/<日期>-<厂商>-<标题>/
 └── raw/          厂商原始报告原样归档（PDF / HTML / JSON）
 ```
 
-## 事故索引（15 条）
+## 事故索引（16 条）
 
 | 日期 | 分级 | 厂商 | 事故 | 时长 | 报告类型 |
 |---|---|---|---|---|---|
 | 2026-12-14 | A | Microsoft Azure | [Post Incident Review (PIR) – Azure DNS – Resolution failures and timeo](incidents/2026-12-14-microsoft-azure-post-incident-review-pir-azure-dns-resolution/) | 305 min | Azure Post Incident Review (PIR) · JR7S-M18 |
 | 2026-12-13 | C | Microsoft Azure | [Azure Storage experiencing issues across multiple regions](incidents/2026-12-13-microsoft-azure-storage-multi-region-failure/) | 660 min | Azure 状态历史页事故记录（未发布 PIR） · YG6T-SK8 |
+| 2026-12-13 | A | Microsoft Azure | [Post Incident Review (PIR) – Azure Storage and dependent services – Fa](incidents/2026-12-13-microsoft-azure-post-incident-review-pir-azure-storage-and-de/) | 1115 min | Azure Post Incident Review (PIR) · YG6T-SK8 |
 | 2026-12-09 | C | Apple | [Apple 多服务故障（Outage）：App Store、Apple Music、Apple TV、Podcasts、iTunes Sto](incidents/2026-12-09-apple-outage-app-store-apple-music-apple-tv/) | 318 min | Apple 系统状态页（仅状态记录，无技术说明） |
 | 2026-11-17 | C | NSA | [NSANet 机密内网临时降级（例行维护期间）](incidents/2026-11-17-nsa-nsanet-classified-network-temporary-degradation/) | — | NSA 官方新闻稿声明（短声明，无技术报告） |
 | 2026-11-17 | C | Apple | [iCloud 登录与 App Store 故障：仅一句「内部更新」](incidents/2026-11-17-apple-icloud-sign-in-and-app-store-internal-update/) | 270 min | Apple 系统状态页（仅状态记录，无任何说明） |
@@ -54,4 +55,4 @@ incidents/<日期>-<厂商>-<标题>/
 | 2026-10-20 | A | Google Cloud | [Multiple services were experiencing issues in the europe-west2 region.](incidents/2026-10-20-google-cloud-multiple-services-were-experiencing-issues-in/) | 368 min | Google Cloud Incident Report (厂商官方) |
 | 2026-10-07 | B | Anthropic (Claude) | [Elevated errors on platform.claude.com](incidents/2026-10-07-anthropic-claude-elevated-errors-on-platform-claude-com/) | 8915 min | Anthropic (Claude) 状态页事故记录 |
 
-_最后更新：2026-12-23 02:01 UTC_
+_最后更新：2026-12-25 02:02 UTC_
