@@ -1,3 +1,5 @@
+> 本文件为合并前的 C 级条目原文（`incidents/2026-12-13-microsoft-azure-storage-multi-region-failure/README.md`），2026-12-31 合并为 A 级时移入此处存档；其中「未披露根因」「660 分钟」等结论已被 PIR 修正，以本条目 `../README.md` 为准。
+
 # Microsoft Azure — Azure Storage 多区域故障（Host Agent 反复崩溃）
 
 > **分级：C 级** · **厂商未发布技术报告**。这是一起多区域、多服务的事件（Azure 自己的 Scenario 1），按其政策**本应发布 Post Incident Review (PIR)**，但截至归档时状态历史页上只有一条状态记录（Tracking ID `YG6T-SK8`），**没有 PIR**。加上 Azure 在事故结束后把实时更新从状态页撤下、清空了 RSS feed，公开可查的技术说明只剩下状态页上的两段话。

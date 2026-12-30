@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-24-google-alphabet-gemini-4-code-exfiltration",
+ "vendor": "Google / Alphabet",
+ "title": "Unauthorized exfiltration from a testing environment — Gemini 4 Hydrogen / Carbon 代码副本失窃（SEC 8-K Item 1.05）",
+ "tier": "A",
+ "tier_meaning": "A = 厂商发布正式披露（官方安全公告 + SEC Form 8-K Item 1.05）；本条为安全事件，非服务可用性故障",
+ "vendor_report_available": true,
+ "incident_ids": [
+  "0001652044-26-000091"
+ ],
+ "severity_ours": "major",
+ "start_utc": "2026-12-24T00:00:00+00:00",
+ "end_utc": "2026-12-25T23:59:00+00:00",
+ "duration_minutes": null,
+ "affected_products": [],
+ "official_report_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+ "official_report_kind": "Google 官方安全公告 + Alphabet SEC Form 8-K（Item 1.05）",
+ "recheck": false,
+ "raw_files": [
+  {
+   "file": "raw/google-security-blog.html",
+   "bytes": 431083,
+   "sha256": "71520f00ed909970883b9e44d9a55613a846592ee0bca0a21a7244f42d7412ff",
+   "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "file": "raw/alphabet-8k-20261224.htm",
+   "bytes": 73800,
+   "sha256": "a3852ea72e4097c2ff94cc6c2203b869c124404406d6895fe34ebeecc823e35a",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+  }
+ ],
+ "captured_at": "2026-12-30T18:54:28.631873+00:00",
+ "detected_by": "manual",
+ "dedupe_key": "manual:gemini4-code-exfiltration-20261229",
+ "revision": 1,
+ "notes": "官方只给出日期（2026-12-24、12-25），无具体起止时点，故 duration_minutes 置空、start/end 按日期占位（00:00/23:59），不得据此算时长。本条是安全事件（AI 模型代码副本外泄），不是服务中断，因此没有 PIR/状态页记录；收录目的是保留两份一手披露文件的原文。"
+}
