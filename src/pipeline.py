@@ -1211,6 +1211,8 @@ def write_index(inc_root: Path) -> None:
         "- AWS `Post-Event Summary (PES)`",
         "- Google Cloud `Incident Report`（状态页 Incident 页含完整 RCA）",
         "- Cloudflare 官方 Post-Mortem 博客",
+        "- **重大安全事件披露（A 级，非服务故障）**：上市公司 `SEC Form 8-K Item 1.05` + 厂商安全博客"
+        "（例如 AI 模型代码/权重外泄）。不属服务中断，但保留一手记录",
         "",
         "**B 级 · 厂商状态页事故记录**（需达影响门槛才收录）",
         "",
