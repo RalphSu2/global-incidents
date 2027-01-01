@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-31-apple-outage-subscription-purchase",
+  "vendor": "Apple",
+  "title": "Subscription Purchase 故障（Outage，单服务）",
+  "tier": "C",
+  "tier_meaning": "C = 厂商未发布技术报告，仅有官方声明 / 状态页 / 通报",
+  "vendor_report_available": false,
+  "incident_ids": [],
+  "severity_ours": "major",
+  "start_utc": "2026-12-31T16:00:00+00:00",
+  "end_utc": "2026-12-31T17:15:00+00:00",
+  "duration_minutes": 75,
+  "affected_products": [
+    "Subscription Purchase"
+  ],
+  "official_report_url": "https://www.apple.com/support/systemstatus/",
+  "official_report_kind": "Apple 系统状态页（仅状态记录，无技术说明）",
+  "recheck": false,
+  "text_sha256": "00912d4882f5f5e780a7bbee96dfeab5a7314042064aec76a922201a677ac2a3",
+  "raw_files": [
+    {
+      "file": "raw/official-report.json",
+      "bytes": 5564,
+      "sha256": "309127d2c9a16c3b36e6778155ced023f0e1ee1c92c98f62233f72506507fb8e",
+      "source_url": "https://www.apple.com/support/systemstatus/data/system_status_en_US.js"
+    }
+  ],
+  "captured_at": "2027-01-01T02:00:37.068970+00:00",
+  "detected_by": "apple_status",
+  "dedupe_key": "apple:1000006063:20261231T1600",
+  "apple_fingerprint": "20b345a06946b30e3fc694626191578c7959338c11f6b715af7f1395f86315b4"
+}
